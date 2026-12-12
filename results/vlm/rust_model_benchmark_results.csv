@@ -1,0 +1,453 @@
+model,image_path,actual_label,raw_response,parsed_prediction,predicted_label,rust_probability,inference_time
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/IMG_20201114_100904.jpg,NO_RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.6783475875854492
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_1691.jpg,NO_RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.6053712368011477
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_7196.jpg,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.2105388641357422
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_570.jpg,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.176868915557861
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_2075.jpg,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.1564373970031738
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_339.jpg,NO_RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.3539769649505615
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_2222.jpg,NO_RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.3815553188323977
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/dbb9223f7e652986a00c0dd8d8f1ccf8 (1).jpg,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.1882212162017822
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_5628.jpg,NO_RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.3776099681854248
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_229.jpg,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.1848349571228027
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_2064.jpg,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.4741096496582031
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_4341.jpg,NO_RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.987534999847412
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_1336.jpg,NO_RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.4801933765411377
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_4327.jpg,NO_RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.3821635246276855
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_4995.jpg,NO_RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.3689072132110596
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_1401.jpg,NO_RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.3902153968811035
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_2882.jpg,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.1959412097930908
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_921.jpg,NO_RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.4014525413513184
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_6105.jpg,NO_RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.3855526447296145
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_574.jpg,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.2174429893493652
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_889.jpg,NO_RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.5328187942504885
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_7372.jpg,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.3356966972351074
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_3857.jpg,NO_RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.7200639247894287
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_3019.jpg,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.1993896961212158
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/89e8b1a9ca8c41919021f8f4faaf37f0.jpg,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.1945793628692627
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_5779.jpg,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.1982882022857666
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_4819.jpg,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.19562029838562
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_7220.jpg,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.2381324768066406
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_3431.jpg,NO_RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.3959650993347168
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_3196.jpg,NO_RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.4417674541473389
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_8561.jpg,NO_RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.5739681720733645
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_1308.jpg,NO_RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.646716594696045
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_2782.jpg,NO_RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.6655631065368652
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_5228.jpg,NO_RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.477018117904663
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_3184.jpg,NO_RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.4320168495178225
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/download (6)(1).jpeg,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.2220170497894287
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/IMG_20201114_100140.jpg,NO_RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.4890296459197998
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/IMG_20201114_100412.jpg,NO_RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.5045359134674072
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_8840.jpg,NO_RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.408402919769287
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/IMG_20201114_101453.jpg,NO_RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.4870576858520508
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_6085.jpg,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.561767816543579
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_3108.jpg,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.3539350032806396
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_5300.jpg,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.4301135540008545
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_8418.jpg,NO_RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.5474400520324707
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_2219.jpg,NO_RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.412761926651001
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_1273.jpg,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.2314863204956057
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_30.jpg,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.4358220100402832
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_8591.jpg,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.2517411708831787
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_6664.jpg,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.4019403457641602
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_4614.jpg,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.2567782402038574
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_7510.jpg,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.383920192718506
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_6323.jpg,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.4145214557647705
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_5121.jpg,NO_RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.6849303245544434
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_9187.jpg,NO_RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.525876522064209
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_1047.jpg,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.4935901165008545
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_5223.jpg,NO_RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.4449636936187744
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_3843.jpg,NO_RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.4204792976379397
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_3418.jpg,NO_RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.4567527770996094
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_7918.jpg,NO_RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.4105091094970703
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_4459.jpg,NO_RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.4552316665649414
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_2124.jpg,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.4075360298156738
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_2397.jpg,NO_RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.6476778984069824
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_1016.jpg,NO_RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.7630622386932373
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_8102.jpg,NO_RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.4566504955291748
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_9071.jpg,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.4923405647277832
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_9543.jpg,NO_RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.4577093124389648
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_4350.jpg,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.30391263961792
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_9108.jpg,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.452763557434082
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_5675.jpg,NO_RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.4336724281311035
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_7191.jpg,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.2659122943878174
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_3547.jpg,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.4431357383728027
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_6860.jpg,NO_RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.6488173007965088
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_3009.jpg,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.432176113128662
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_8382.jpg,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.2810673713684082
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_1861.jpg,NO_RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.4570448398590088
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/azer2003120026fbtr.jpg,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.2261199951171875
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/dbb9223f7e652986a00c0dd8d8f1ccf8.jpg,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.323286533355713
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_9490.jpg,NO_RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.4834787845611572
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_3623.jpg,NO_RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.455923557281494
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/cracked-rail(1).webp,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.3368690013885498
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_1460.jpg,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.3829851150512695
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_9133.jpg,NO_RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.6809022426605225
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_1619.jpg,NO_RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.6247062683105469
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_8156.jpg,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.4975805282592771
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_8706.jpg,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.3392581939697266
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_6014.jpg,NO_RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.4461078643798828
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_3340.jpg,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.4810092449188232
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_638.jpg,NO_RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.457050323486328
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/IMG_20201114_100344.jpg,NO_RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.5886270999908447
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_501.jpg,NO_RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.6410667896270752
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_1698.jpg,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.4776370525360107
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_5520.jpg,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.4756410121917725
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_4669.jpg,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.5628232955932615
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_7290.jpg,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.3220181465148926
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_249.jpg,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.3111953735351562
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_4154.jpg,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.287449836730957
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_7138.jpg,NO_RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.4846246242523191
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_3304.jpg,NO_RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.5007331371307373
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/download (2).jpeg,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.3114562034606934
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_8265.jpg,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.4610638618469238
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_7691.jpg,NO_RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.6773951053619385
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_224.jpg,NO_RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.775630235671997
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_6761.jpg,NO_RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.5254433155059814
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_2692.jpg,NO_RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.5070738792419434
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_2164.jpg,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.4508967399597168
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_579.jpg,NO_RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.5478286743164062
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_6052.jpg,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.4883654117584229
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_8526.jpg,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.5732336044311523
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_9253.jpg,NO_RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.6056246757507324
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_9850.jpg,NO_RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.734832763671875
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_7974.jpg,NO_RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.780855655670166
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_7081.jpg,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.562045335769653
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_9573.jpg,NO_RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.543187141418457
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_5582.jpg,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.3542416095733645
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_1738.jpg,NO_RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.5096759796142578
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_2870.jpg,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.3199284076690674
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_1142.jpg,NO_RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.524977445602417
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_6242.jpg,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.6716482639312744
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_2287.jpg,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.7574865818023682
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_3374.jpg,NO_RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.790907621383667
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_616.jpg,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.3479254245758057
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_2430.jpg,NO_RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.4936161041259766
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_2173.jpg,NO_RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.5375089645385742
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_9988.jpg,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.3206489086151123
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_2194.jpg,NO_RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.3493037223815918
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_9265.jpg,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.3531432151794434
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/damagetotrackfromcollisionlfb.jpg,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.336756706237793
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_667.jpg,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.643324851989746
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_1386.jpg,NO_RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.754246950149536
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_9613.jpg,NO_RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.6726384162902832
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_3524.jpg,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.3335018157958984
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_9837.jpg,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.3298451900482178
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_1091.jpg,NO_RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.5410175323486328
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_3181.jpg,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.3423714637756348
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_3386.jpg,NO_RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.5376887321472168
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_5678.jpg,NO_RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.520195484161377
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_6720.jpg,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.4955062866210938
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_1493.jpg,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.766566514968872
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_5036.jpg,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.533630132675171
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_1631.jpg,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.6415669918060305
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/download (5)(2).jpeg,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.3443949222564695
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_1973.jpg,NO_RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.5579090118408203
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_2275.jpg,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.3529584407806396
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_5726.jpg,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.3725101947784424
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_6534.jpg,NO_RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.5454058647155762
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_2244.jpg,NO_RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.3609094619750977
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_1095.jpg,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.784589767456055
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_6411.jpg,NO_RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.7405402660369873
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_4750.jpg,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.3833513259887695
+LLaVA-1.5-7B-hf,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_9570.jpg,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.3629584312438965
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/IMG_20201114_100904.jpg,NO_RUST,,UNCERTAIN,UNCERTAIN,,0.4492301940917969
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_1691.jpg,NO_RUST,,UNCERTAIN,UNCERTAIN,,0.3842558860778808
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_7196.jpg,RUST,,UNCERTAIN,UNCERTAIN,,0.1898331642150879
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_570.jpg,RUST,,UNCERTAIN,UNCERTAIN,,0.1921045780181884
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_2075.jpg,RUST,,UNCERTAIN,UNCERTAIN,,0.2082555294036865
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_339.jpg,NO_RUST,,UNCERTAIN,UNCERTAIN,,0.3831217288970947
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_2222.jpg,NO_RUST,,UNCERTAIN,UNCERTAIN,,0.358638048171997
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/dbb9223f7e652986a00c0dd8d8f1ccf8 (1).jpg,RUST,,UNCERTAIN,UNCERTAIN,,0.1987028121948242
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_5628.jpg,NO_RUST,,UNCERTAIN,UNCERTAIN,,0.3757224082946777
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_229.jpg,RUST,,UNCERTAIN,UNCERTAIN,,0.1979367733001709
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_2064.jpg,RUST,,UNCERTAIN,UNCERTAIN,,0.3487486839294433
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_4341.jpg,NO_RUST,,UNCERTAIN,UNCERTAIN,,0.3748512268066406
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_1336.jpg,NO_RUST,,UNCERTAIN,UNCERTAIN,,0.3531644344329834
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_4327.jpg,NO_RUST,,UNCERTAIN,UNCERTAIN,,0.3629515171051025
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_4995.jpg,NO_RUST,,UNCERTAIN,UNCERTAIN,,0.3904290199279785
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_1401.jpg,NO_RUST,,UNCERTAIN,UNCERTAIN,,0.3566112518310547
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_2882.jpg,RUST,,UNCERTAIN,UNCERTAIN,,0.2017695903778076
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_921.jpg,NO_RUST,,UNCERTAIN,UNCERTAIN,,0.3803081512451172
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_6105.jpg,NO_RUST,,UNCERTAIN,UNCERTAIN,,0.3482060432434082
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_574.jpg,RUST,,UNCERTAIN,UNCERTAIN,,0.1986825466156005
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_889.jpg,NO_RUST,,UNCERTAIN,UNCERTAIN,,0.3576023578643799
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_7372.jpg,RUST,,UNCERTAIN,UNCERTAIN,,0.2398452758789062
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_3857.jpg,NO_RUST,,UNCERTAIN,UNCERTAIN,,0.4487988948822021
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_3019.jpg,RUST,,UNCERTAIN,UNCERTAIN,,0.2195799350738525
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/89e8b1a9ca8c41919021f8f4faaf37f0.jpg,RUST,,UNCERTAIN,UNCERTAIN,,0.2219612598419189
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_5779.jpg,RUST,"EXAMPLE:
+""RUST"":
+- ""NO_RUST"":",RUST,RUST,1.0,1.1219415664672852
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_4819.jpg,RUST,,UNCERTAIN,UNCERTAIN,,0.215188980102539
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_7220.jpg,RUST,,UNCERTAIN,UNCERTAIN,,0.212238073348999
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_3431.jpg,NO_RUST,,UNCERTAIN,UNCERTAIN,,0.4742517471313476
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_3196.jpg,NO_RUST,,UNCERTAIN,UNCERTAIN,,0.4521505832672119
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_8561.jpg,NO_RUST,,UNCERTAIN,UNCERTAIN,,0.4602429866790771
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_1308.jpg,NO_RUST,,UNCERTAIN,UNCERTAIN,,0.3764369487762451
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_2782.jpg,NO_RUST,,UNCERTAIN,UNCERTAIN,,0.3559639453887939
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_5228.jpg,NO_RUST,,UNCERTAIN,UNCERTAIN,,0.3505711555480957
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_3184.jpg,NO_RUST,,UNCERTAIN,UNCERTAIN,,0.4081742763519287
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/download (6)(1).jpeg,RUST,,UNCERTAIN,UNCERTAIN,,0.194169282913208
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/IMG_20201114_100140.jpg,NO_RUST,,UNCERTAIN,UNCERTAIN,,0.3938312530517578
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/IMG_20201114_100412.jpg,NO_RUST,,UNCERTAIN,UNCERTAIN,,0.4370675086975097
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_8840.jpg,NO_RUST,,UNCERTAIN,UNCERTAIN,,0.3595263957977295
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/IMG_20201114_101453.jpg,NO_RUST,,UNCERTAIN,UNCERTAIN,,0.4127423763275146
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_6085.jpg,RUST,,UNCERTAIN,UNCERTAIN,,0.3730294704437256
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_3108.jpg,RUST,,UNCERTAIN,UNCERTAIN,,0.1921083927154541
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_5300.jpg,RUST,,UNCERTAIN,UNCERTAIN,,0.189023733139038
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_8418.jpg,NO_RUST,,UNCERTAIN,UNCERTAIN,,0.3630914688110351
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_2219.jpg,NO_RUST,,UNCERTAIN,UNCERTAIN,,0.3586616516113281
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_1273.jpg,RUST,,UNCERTAIN,UNCERTAIN,,0.217583417892456
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_30.jpg,RUST,,UNCERTAIN,UNCERTAIN,,0.3558897972106933
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_8591.jpg,RUST,,UNCERTAIN,UNCERTAIN,,0.2087063789367675
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_6664.jpg,RUST,,UNCERTAIN,UNCERTAIN,,0.3569018840789795
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_4614.jpg,RUST,,UNCERTAIN,UNCERTAIN,,0.1948065757751464
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_7510.jpg,RUST,,UNCERTAIN,UNCERTAIN,,0.2043321132659912
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_6323.jpg,RUST,,UNCERTAIN,UNCERTAIN,,0.1949782371520996
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_5121.jpg,NO_RUST,,UNCERTAIN,UNCERTAIN,,0.3624334335327148
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_9187.jpg,NO_RUST,,UNCERTAIN,UNCERTAIN,,0.3520820140838623
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_1047.jpg,RUST,,UNCERTAIN,UNCERTAIN,,0.3701319694519043
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_5223.jpg,NO_RUST,,UNCERTAIN,UNCERTAIN,,0.3601386547088623
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_3843.jpg,NO_RUST,,UNCERTAIN,UNCERTAIN,,0.3622522354125976
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_3418.jpg,NO_RUST,,UNCERTAIN,UNCERTAIN,,0.3709251880645752
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_7918.jpg,NO_RUST,,UNCERTAIN,UNCERTAIN,,0.3514072895050049
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_4459.jpg,NO_RUST,,UNCERTAIN,UNCERTAIN,,0.347628116607666
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_2124.jpg,RUST,,UNCERTAIN,UNCERTAIN,,0.2060024738311767
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_2397.jpg,NO_RUST,,UNCERTAIN,UNCERTAIN,,0.3639862537384033
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_1016.jpg,NO_RUST,,UNCERTAIN,UNCERTAIN,,0.470334529876709
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_8102.jpg,NO_RUST,,UNCERTAIN,UNCERTAIN,,0.455707311630249
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_9071.jpg,RUST,,UNCERTAIN,UNCERTAIN,,0.4685201644897461
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_9543.jpg,NO_RUST,,UNCERTAIN,UNCERTAIN,,0.4447536468505859
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_4350.jpg,RUST,,UNCERTAIN,UNCERTAIN,,0.2989318370819092
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_9108.jpg,RUST,,UNCERTAIN,UNCERTAIN,,0.4387838840484619
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_5675.jpg,NO_RUST,,UNCERTAIN,UNCERTAIN,,0.4677000045776367
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_7191.jpg,RUST,,UNCERTAIN,UNCERTAIN,,0.2362933158874511
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_3547.jpg,RUST,,UNCERTAIN,UNCERTAIN,,0.2200613021850586
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_6860.jpg,NO_RUST,,UNCERTAIN,UNCERTAIN,,0.4628071784973144
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_3009.jpg,RUST,,UNCERTAIN,UNCERTAIN,,0.2032358646392822
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_8382.jpg,RUST,,UNCERTAIN,UNCERTAIN,,0.2059404850006103
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_1861.jpg,NO_RUST,,UNCERTAIN,UNCERTAIN,,0.3582253456115722
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/azer2003120026fbtr.jpg,RUST,,UNCERTAIN,UNCERTAIN,,0.2118351459503173
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/dbb9223f7e652986a00c0dd8d8f1ccf8.jpg,RUST,,UNCERTAIN,UNCERTAIN,,0.1965935230255127
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_9490.jpg,NO_RUST,,UNCERTAIN,UNCERTAIN,,0.3456332683563232
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_3623.jpg,NO_RUST,,UNCERTAIN,UNCERTAIN,,0.3637540340423584
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/cracked-rail(1).webp,RUST,,UNCERTAIN,UNCERTAIN,,0.2637581825256347
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_1460.jpg,RUST,,UNCERTAIN,UNCERTAIN,,0.1999027729034423
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_9133.jpg,NO_RUST,,UNCERTAIN,UNCERTAIN,,0.3580937385559082
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_1619.jpg,NO_RUST,,UNCERTAIN,UNCERTAIN,,0.3638980388641357
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_8156.jpg,RUST,,UNCERTAIN,UNCERTAIN,,0.3652827739715576
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_8706.jpg,RUST,,UNCERTAIN,UNCERTAIN,,0.2444970607757568
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_6014.jpg,NO_RUST,,UNCERTAIN,UNCERTAIN,,0.3559913635253906
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_3340.jpg,RUST,,UNCERTAIN,UNCERTAIN,,0.3761684894561767
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_638.jpg,NO_RUST,,UNCERTAIN,UNCERTAIN,,0.3574743270874023
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/IMG_20201114_100344.jpg,NO_RUST,,UNCERTAIN,UNCERTAIN,,0.4179584980010986
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_501.jpg,NO_RUST,,UNCERTAIN,UNCERTAIN,,0.3580281734466553
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_1698.jpg,RUST,,UNCERTAIN,UNCERTAIN,,0.1967062950134277
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_5520.jpg,RUST,,UNCERTAIN,UNCERTAIN,,0.2071218490600586
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_4669.jpg,RUST,,UNCERTAIN,UNCERTAIN,,0.3710215091705322
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_7290.jpg,RUST,,UNCERTAIN,UNCERTAIN,,0.2086915969848632
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_249.jpg,RUST,,UNCERTAIN,UNCERTAIN,,0.1993072032928466
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_4154.jpg,RUST,,UNCERTAIN,UNCERTAIN,,0.2008154392242431
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_7138.jpg,NO_RUST,,UNCERTAIN,UNCERTAIN,,0.3680462837219238
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_3304.jpg,NO_RUST,,UNCERTAIN,UNCERTAIN,,0.3591384887695312
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/download (2).jpeg,RUST,,UNCERTAIN,UNCERTAIN,,0.1931636333465576
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_8265.jpg,RUST,,UNCERTAIN,UNCERTAIN,,0.2008020877838134
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_7691.jpg,NO_RUST,,UNCERTAIN,UNCERTAIN,,0.3717563152313232
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_224.jpg,NO_RUST,,UNCERTAIN,UNCERTAIN,,0.3637294769287109
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_6761.jpg,NO_RUST,,UNCERTAIN,UNCERTAIN,,0.3609824180603027
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_2692.jpg,NO_RUST,,UNCERTAIN,UNCERTAIN,,0.3641257286071777
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_2164.jpg,RUST,,UNCERTAIN,UNCERTAIN,,0.3541040420532226
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_579.jpg,NO_RUST,,UNCERTAIN,UNCERTAIN,,0.4181420803070068
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_6052.jpg,RUST,,UNCERTAIN,UNCERTAIN,,0.4651696681976318
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_8526.jpg,RUST,,UNCERTAIN,UNCERTAIN,,0.4346091747283935
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_9253.jpg,NO_RUST,,UNCERTAIN,UNCERTAIN,,0.4252769947052002
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_9850.jpg,NO_RUST,,UNCERTAIN,UNCERTAIN,,0.4391942024230957
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_7974.jpg,NO_RUST,,UNCERTAIN,UNCERTAIN,,0.4281437397003174
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_7081.jpg,RUST,"Example: ""RUST"" would be ""NO_RUST"" in this example.",RUST,RUST,1.0,1.4983572959899902
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_9573.jpg,NO_RUST,,UNCERTAIN,UNCERTAIN,,0.3636071681976318
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_5582.jpg,RUST,,UNCERTAIN,UNCERTAIN,,0.2039804458618164
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_1738.jpg,NO_RUST,,UNCERTAIN,UNCERTAIN,,0.3712966442108154
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_2870.jpg,RUST,,UNCERTAIN,UNCERTAIN,,0.2010958194732666
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_1142.jpg,NO_RUST,,UNCERTAIN,UNCERTAIN,,0.3505368232727051
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_6242.jpg,RUST,,UNCERTAIN,UNCERTAIN,,0.4137074947357178
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_2287.jpg,RUST,,UNCERTAIN,UNCERTAIN,,0.3739681243896484
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_3374.jpg,NO_RUST,,UNCERTAIN,UNCERTAIN,,0.3641462326049804
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_616.jpg,RUST,,UNCERTAIN,UNCERTAIN,,0.2044610977172851
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_2430.jpg,NO_RUST,,UNCERTAIN,UNCERTAIN,,0.38116455078125
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_2173.jpg,NO_RUST,,UNCERTAIN,UNCERTAIN,,0.3890624046325683
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_9988.jpg,RUST,,UNCERTAIN,UNCERTAIN,,0.1996078491210937
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_2194.jpg,NO_RUST,,UNCERTAIN,UNCERTAIN,,0.2425832748413086
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_9265.jpg,RUST,,UNCERTAIN,UNCERTAIN,,0.1986675262451172
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/damagetotrackfromcollisionlfb.jpg,RUST,,UNCERTAIN,UNCERTAIN,,0.202472448348999
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_667.jpg,RUST,,UNCERTAIN,UNCERTAIN,,0.3674070835113525
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_1386.jpg,NO_RUST,,UNCERTAIN,UNCERTAIN,,0.4079976081848144
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_9613.jpg,NO_RUST,,UNCERTAIN,UNCERTAIN,,0.3740274906158447
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_3524.jpg,RUST,,UNCERTAIN,UNCERTAIN,,0.204690933227539
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_9837.jpg,RUST,,UNCERTAIN,UNCERTAIN,,0.2325763702392578
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_1091.jpg,NO_RUST,"Example: ""RUST"" would be ""RUST"" not ""rust""",RUST,RUST,1.0,1.0387868881225586
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_3181.jpg,RUST,,UNCERTAIN,UNCERTAIN,,0.1961555480957031
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_3386.jpg,NO_RUST,,UNCERTAIN,UNCERTAIN,,0.3544988632202148
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_5678.jpg,NO_RUST,,UNCERTAIN,UNCERTAIN,,0.3659939765930176
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_6720.jpg,RUST,,UNCERTAIN,UNCERTAIN,,0.2001576423645019
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_1493.jpg,RUST,,UNCERTAIN,UNCERTAIN,,0.3755710124969482
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_5036.jpg,RUST,,UNCERTAIN,UNCERTAIN,,0.200958251953125
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_1631.jpg,RUST,,UNCERTAIN,UNCERTAIN,,0.3883357048034668
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/download (5)(2).jpeg,RUST,,UNCERTAIN,UNCERTAIN,,0.2013354301452636
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_1973.jpg,NO_RUST,,UNCERTAIN,UNCERTAIN,,0.3844237327575683
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_2275.jpg,RUST,,UNCERTAIN,UNCERTAIN,,0.1993720531463623
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_5726.jpg,RUST,,UNCERTAIN,UNCERTAIN,,0.2400996685028076
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_6534.jpg,NO_RUST,,UNCERTAIN,UNCERTAIN,,0.4376592636108398
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_2244.jpg,NO_RUST,,UNCERTAIN,UNCERTAIN,,0.2278249263763427
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_1095.jpg,RUST,,UNCERTAIN,UNCERTAIN,,0.4528963565826416
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_6411.jpg,NO_RUST,,UNCERTAIN,UNCERTAIN,,0.4474177360534668
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_4750.jpg,RUST,,UNCERTAIN,UNCERTAIN,,0.2439718246459961
+PaliGemma-3B-mix-224,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_9570.jpg,RUST,,UNCERTAIN,UNCERTAIN,,0.229466438293457
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/IMG_20201114_100904.jpg,NO_RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.7690212726593018
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_1691.jpg,NO_RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.7595350742340088
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_7196.jpg,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.1083190441131592
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_570.jpg,RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.1619155406951904
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_2075.jpg,RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.536064386367798
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_339.jpg,NO_RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.6474618911743164
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_2222.jpg,NO_RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.65386700630188
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/dbb9223f7e652986a00c0dd8d8f1ccf8 (1).jpg,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,0.9019062519073486
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_5628.jpg,NO_RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.6101157665252686
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_229.jpg,RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.121828556060791
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_2064.jpg,RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.6030523777008057
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_4341.jpg,NO_RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.7157981395721436
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_1336.jpg,NO_RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,2.063061237335205
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_4327.jpg,NO_RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,2.012970209121704
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_4995.jpg,NO_RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.6481056213378906
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_1401.jpg,NO_RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.6858642101287842
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_2882.jpg,RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.0567905902862549
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_921.jpg,NO_RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.6353981494903564
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_6105.jpg,NO_RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.6109373569488523
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_574.jpg,RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.195528268814087
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_889.jpg,NO_RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.8140971660614011
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_7372.jpg,RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.2632858753204346
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_3857.jpg,NO_RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.938756227493286
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_3019.jpg,RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,0.965996265411377
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/89e8b1a9ca8c41919021f8f4faaf37f0.jpg,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.0572240352630615
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_5779.jpg,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.1575210094451904
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_4819.jpg,RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.0280897617340088
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_7220.jpg,RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,0.9775841236114502
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_3431.jpg,NO_RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.642936944961548
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_3196.jpg,NO_RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.6547298431396484
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_8561.jpg,NO_RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.8535747528076167
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_1308.jpg,NO_RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,2.0859827995300293
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_2782.jpg,NO_RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.948641300201416
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_5228.jpg,NO_RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.652606725692749
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_3184.jpg,NO_RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.6877341270446775
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/download (6)(1).jpeg,RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,0.9887290000915528
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/IMG_20201114_100140.jpg,NO_RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.634845733642578
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/IMG_20201114_100412.jpg,NO_RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.714595079421997
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_8840.jpg,NO_RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.7827973365783691
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/IMG_20201114_101453.jpg,NO_RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,2.176676034927368
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_6085.jpg,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.9035003185272217
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_3108.jpg,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,0.9131648540496826
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_5300.jpg,RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,0.9845271110534668
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_8418.jpg,NO_RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.6132144927978516
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_2219.jpg,NO_RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.6686124801635742
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_1273.jpg,RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.3042080402374268
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_30.jpg,RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.6287736892700195
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_8591.jpg,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.0402560234069824
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_6664.jpg,RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,2.132625102996826
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_4614.jpg,RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.3235881328582764
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_7510.jpg,RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.292543888092041
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_6323.jpg,RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.050633430480957
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_5121.jpg,NO_RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.6659626960754397
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_9187.jpg,NO_RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.679992914199829
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_1047.jpg,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.6102900505065918
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_5223.jpg,NO_RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.6320035457611084
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_3843.jpg,NO_RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.7939019203186035
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_3418.jpg,NO_RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,2.099348306655884
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_7918.jpg,NO_RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.90459942817688
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_4459.jpg,NO_RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.6567769050598145
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_2124.jpg,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.178196907043457
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_2397.jpg,NO_RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.6876776218414309
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_1016.jpg,NO_RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.6904480457305908
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_8102.jpg,NO_RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.607567548751831
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_9071.jpg,RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.88187575340271
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_9543.jpg,NO_RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,2.1702001094818115
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_4350.jpg,RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.606578350067139
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_9108.jpg,RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.6776971817016602
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_5675.jpg,NO_RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.607272386550903
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_7191.jpg,RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.0082077980041504
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_3547.jpg,RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.1549899578094482
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_6860.jpg,NO_RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.685354709625244
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_3009.jpg,RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,0.9913408756256104
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_8382.jpg,RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.0735652446746826
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_1861.jpg,NO_RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.831437349319458
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/azer2003120026fbtr.jpg,RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.4722881317138672
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/dbb9223f7e652986a00c0dd8d8f1ccf8.jpg,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.0999205112457275
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_9490.jpg,NO_RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.6989388465881348
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_3623.jpg,NO_RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.6827962398529053
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/cracked-rail(1).webp,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.162588119506836
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_1460.jpg,RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.01247239112854
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_9133.jpg,NO_RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.6237733364105225
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_1619.jpg,NO_RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.6399598121643066
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_8156.jpg,RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.8429362773895264
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_8706.jpg,RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.582425832748413
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_6014.jpg,NO_RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.9318373203277588
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_3340.jpg,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.6659083366394043
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_638.jpg,NO_RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.641887903213501
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/IMG_20201114_100344.jpg,NO_RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.8113276958465576
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_501.jpg,NO_RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.7127716541290283
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_1698.jpg,RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.1088781356811523
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_5520.jpg,RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.0115318298339844
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_4669.jpg,RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.999901533126831
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_7290.jpg,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.4866220951080322
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_249.jpg,RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.2116565704345703
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_4154.jpg,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,0.9400520324707032
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_7138.jpg,NO_RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.6966357231140137
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_3304.jpg,NO_RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.729006290435791
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/download (2).jpeg,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,0.9537191390991212
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_8265.jpg,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.0178351402282717
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_7691.jpg,NO_RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.6836810111999512
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_224.jpg,NO_RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.870596170425415
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_6761.jpg,NO_RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,2.209312438964844
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_2692.jpg,NO_RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.925842523574829
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_2164.jpg,RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.7362403869628906
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_579.jpg,NO_RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.6972177028656006
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_6052.jpg,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.6407184600830078
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_8526.jpg,RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.7576627731323242
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_9253.jpg,NO_RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.700869083404541
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_9850.jpg,NO_RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.9860353469848635
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_7974.jpg,NO_RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,2.181766986846924
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_7081.jpg,RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.710195779800415
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_9573.jpg,NO_RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.6615545749664309
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_5582.jpg,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.198861598968506
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_1738.jpg,NO_RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.7179627418518066
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_2870.jpg,RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.014232158660889
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_1142.jpg,NO_RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.665855884552002
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_6242.jpg,RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.8883097171783447
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_2287.jpg,RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,2.208043098449707
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_3374.jpg,NO_RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.8606336116790767
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_616.jpg,RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.0276310443878174
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_2430.jpg,NO_RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.69736647605896
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_2173.jpg,NO_RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.7073073387145996
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_9988.jpg,RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,0.9914023876190186
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_2194.jpg,NO_RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.296795129776001
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_9265.jpg,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.0088670253753662
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/damagetotrackfromcollisionlfb.jpg,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.0352132320404053
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_667.jpg,RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,2.100165843963623
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_1386.jpg,NO_RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.9260308742523196
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_9613.jpg,NO_RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.7527365684509275
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_3524.jpg,RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.0285985469818115
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_9837.jpg,RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.072007656097412
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_1091.jpg,NO_RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.6136839389801023
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_3181.jpg,RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.102125883102417
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_3386.jpg,NO_RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.6849396228790283
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_5678.jpg,NO_RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.8316192626953125
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_6720.jpg,RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.1818454265594482
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_1493.jpg,RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,2.2300984859466557
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_5036.jpg,RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.0030808448791504
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_1631.jpg,RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.696568727493286
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/download (5)(2).jpeg,RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.0203778743743896
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_1973.jpg,NO_RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.6580119132995603
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_2275.jpg,RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.0245294570922852
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_5726.jpg,RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.1724059581756592
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_6534.jpg,NO_RUST,"{""label"": ""RUST""}",RUST,RUST,1.0,1.630194902420044
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_2244.jpg,NO_RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.3231256008148191
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_1095.jpg,RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,2.181486129760742
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_6411.jpg,NO_RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.892289400100708
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_4750.jpg,RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.018115758895874
+Qwen2.5-VL-3B-Instruct,/kaggle/input/railway-data-imageslabels-incsv/Railway_data_images+labels/aug_prefix_0_9570.jpg,RUST,"{""label"": ""NO_RUST""}",NO_RUST,NO_RUST,0.0,1.105457067489624

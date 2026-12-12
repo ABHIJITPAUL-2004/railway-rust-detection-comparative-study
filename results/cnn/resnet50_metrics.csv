@@ -1,0 +1,2 @@
+Model Name,Accuracy (%),Precision,Recall,F1-Score,Avg Latency/Image (s),Total Images,Training Time (s)
+ResNet50,92.2,0.9167,0.9296,0.9231,0.1533,141,432.34

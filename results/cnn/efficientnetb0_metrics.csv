@@ -1,0 +1,2 @@
+Model Name,Accuracy (%),Precision,Recall,F1-Score,Avg Latency/Image (s),Total Images,Training Time (s)
+EfficientNetB0,92.2,0.9286,0.9155,0.922,0.2364,141,512.61

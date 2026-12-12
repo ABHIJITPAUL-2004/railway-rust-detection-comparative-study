@@ -1,0 +1,151 @@
+image_path,label,binary_label,y
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/IMG_20201114_100904.jpg,Non Defective,Non-Rust,0
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_1691.jpg,Non Defective,Non-Rust,0
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_7196.jpg,Defective,Rust,1
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_570.jpg,Defective,Rust,1
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_2075.jpg,Defective,Rust,1
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_339.jpg,Non Defective,Non-Rust,0
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_2222.jpg,Non Defective,Non-Rust,0
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/dbb9223f7e652986a00c0dd8d8f1ccf8 (1).jpg,Defective,Rust,1
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_5628.jpg,Non Defective,Non-Rust,0
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_229.jpg,Defective,Rust,1
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_2064.jpg,Defective,Rust,1
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_4341.jpg,Non Defective,Non-Rust,0
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_1336.jpg,Non Defective,Non-Rust,0
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_4327.jpg,Non Defective,Non-Rust,0
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_4995.jpg,Non Defective,Non-Rust,0
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_1401.jpg,Non Defective,Non-Rust,0
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_2882.jpg,Defective,Rust,1
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_921.jpg,Non Defective,Non-Rust,0
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_6105.jpg,Non Defective,Non-Rust,0
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_574.jpg,Defective,Rust,1
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_889.jpg,Non Defective,Non-Rust,0
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_7372.jpg,Defective,Rust,1
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_3857.jpg,Non Defective,Non-Rust,0
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_3019.jpg,Defective,Rust,1
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/89e8b1a9ca8c41919021f8f4faaf37f0.jpg,Defective,Rust,1
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_5779.jpg,Defective,Rust,1
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_4819.jpg,Defective,Rust,1
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_7220.jpg,Defective,Rust,1
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_3431.jpg,Non Defective,Non-Rust,0
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_3196.jpg,Non Defective,Non-Rust,0
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_8561.jpg,Non Defective,Non-Rust,0
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_1308.jpg,Non Defective,Non-Rust,0
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_2782.jpg,Non Defective,Non-Rust,0
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_5228.jpg,Non Defective,Non-Rust,0
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_3184.jpg,Non Defective,Non-Rust,0
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/download (6)(1).jpeg,Defective,Rust,1
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/IMG_20201114_100140.jpg,Non Defective,Non-Rust,0
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/IMG_20201114_100412.jpg,Non Defective,Non-Rust,0
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_8840.jpg,Non Defective,Non-Rust,0
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/IMG_20201114_101453.jpg,Non Defective,Non-Rust,0
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_6085.jpg,Defective,Rust,1
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_3108.jpg,Defective,Rust,1
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_5300.jpg,Defective,Rust,1
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_8418.jpg,Non Defective,Non-Rust,0
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_2219.jpg,Non Defective,Non-Rust,0
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_1273.jpg,Defective,Rust,1
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_30.jpg,Defective,Rust,1
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_8591.jpg,Defective,Rust,1
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_6664.jpg,Defective,Rust,1
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_4614.jpg,Defective,Rust,1
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_7510.jpg,Defective,Rust,1
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_6323.jpg,Defective,Rust,1
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_5121.jpg,Non Defective,Non-Rust,0
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_9187.jpg,Non Defective,Non-Rust,0
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_1047.jpg,Defective,Rust,1
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_5223.jpg,Non Defective,Non-Rust,0
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_3843.jpg,Non Defective,Non-Rust,0
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_3418.jpg,Non Defective,Non-Rust,0
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_7918.jpg,Non Defective,Non-Rust,0
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_4459.jpg,Non Defective,Non-Rust,0
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_2124.jpg,Defective,Rust,1
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_2397.jpg,Non Defective,Non-Rust,0
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_1016.jpg,Non Defective,Non-Rust,0
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_8102.jpg,Non Defective,Non-Rust,0
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_9071.jpg,Defective,Rust,1
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_9543.jpg,Non Defective,Non-Rust,0
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_4350.jpg,Defective,Rust,1
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_9108.jpg,Defective,Rust,1
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_5675.jpg,Non Defective,Non-Rust,0
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_7191.jpg,Defective,Rust,1
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_3547.jpg,Defective,Rust,1
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_6860.jpg,Non Defective,Non-Rust,0
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_3009.jpg,Defective,Rust,1
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_8382.jpg,Defective,Rust,1
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_1861.jpg,Non Defective,Non-Rust,0
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/azer2003120026fbtr.jpg,Defective,Rust,1
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/dbb9223f7e652986a00c0dd8d8f1ccf8.jpg,Defective,Rust,1
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_9490.jpg,Non Defective,Non-Rust,0
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_3623.jpg,Non Defective,Non-Rust,0
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/cracked-rail(1).webp,Defective,Rust,1
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_1460.jpg,Defective,Rust,1
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_9133.jpg,Non Defective,Non-Rust,0
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_1619.jpg,Non Defective,Non-Rust,0
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_8156.jpg,Defective,Rust,1
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_8706.jpg,Defective,Rust,1
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_6014.jpg,Non Defective,Non-Rust,0
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_3340.jpg,Defective,Rust,1
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_638.jpg,Non Defective,Non-Rust,0
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/IMG_20201114_100344.jpg,Non Defective,Non-Rust,0
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_501.jpg,Non Defective,Non-Rust,0
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_1698.jpg,Defective,Rust,1
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_5520.jpg,Defective,Rust,1
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_4669.jpg,Defective,Rust,1
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_7290.jpg,Defective,Rust,1
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_249.jpg,Defective,Rust,1
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_4154.jpg,Defective,Rust,1
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_7138.jpg,Non Defective,Non-Rust,0
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_3304.jpg,Non Defective,Non-Rust,0
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/download (2).jpeg,Defective,Rust,1
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_8265.jpg,Defective,Rust,1
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_7691.jpg,Non Defective,Non-Rust,0
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_224.jpg,Non Defective,Non-Rust,0
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_6761.jpg,Non Defective,Non-Rust,0
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_2692.jpg,Non Defective,Non-Rust,0
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_2164.jpg,Defective,Rust,1
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_579.jpg,Non Defective,Non-Rust,0
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_6052.jpg,Defective,Rust,1
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_8526.jpg,Defective,Rust,1
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_9253.jpg,Non Defective,Non-Rust,0
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_9850.jpg,Non Defective,Non-Rust,0
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_7974.jpg,Non Defective,Non-Rust,0
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_7081.jpg,Defective,Rust,1
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_9573.jpg,Non Defective,Non-Rust,0
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_5582.jpg,Defective,Rust,1
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_1738.jpg,Non Defective,Non-Rust,0
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_2870.jpg,Defective,Rust,1
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_1142.jpg,Non Defective,Non-Rust,0
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_6242.jpg,Defective,Rust,1
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_2287.jpg,Defective,Rust,1
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_3374.jpg,Non Defective,Non-Rust,0
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_616.jpg,Defective,Rust,1
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_2430.jpg,Non Defective,Non-Rust,0
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_2173.jpg,Non Defective,Non-Rust,0
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_9988.jpg,Defective,Rust,1
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_2194.jpg,Non Defective,Non-Rust,0
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_9265.jpg,Defective,Rust,1
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/damagetotrackfromcollisionlfb.jpg,Defective,Rust,1
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_667.jpg,Defective,Rust,1
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_1386.jpg,Non Defective,Non-Rust,0
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_9613.jpg,Non Defective,Non-Rust,0
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_3524.jpg,Defective,Rust,1
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_9837.jpg,Defective,Rust,1
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_1091.jpg,Non Defective,Non-Rust,0
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_3181.jpg,Defective,Rust,1
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_3386.jpg,Non Defective,Non-Rust,0
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_5678.jpg,Non Defective,Non-Rust,0
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_6720.jpg,Defective,Rust,1
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_1493.jpg,Defective,Rust,1
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_5036.jpg,Defective,Rust,1
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_1631.jpg,Defective,Rust,1
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/download (5)(2).jpeg,Defective,Rust,1
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_1973.jpg,Non Defective,Non-Rust,0
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_2275.jpg,Defective,Rust,1
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_5726.jpg,Defective,Rust,1
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_6534.jpg,Non Defective,Non-Rust,0
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_2244.jpg,Non Defective,Non-Rust,0
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_1095.jpg,Defective,Rust,1
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_6411.jpg,Non Defective,Non-Rust,0
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_4750.jpg,Defective,Rust,1
+/root/.cache/kagglehub/datasets/salmaneunus/railway-data-imageslabels-incsv/versions/1/Railway_data_images+labels/aug_prefix_0_9570.jpg,Defective,Rust,1

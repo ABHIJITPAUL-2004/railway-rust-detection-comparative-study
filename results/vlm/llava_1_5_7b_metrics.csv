@@ -1,0 +1,2 @@
+Model Name,Accuracy (%),Precision,Recall,F1-Score,Avg Latency/Image (s),Total Images,Successful,Uncertain,Failed
+LLaVA-1.5-7B-hf,50.0,0.5,1.0,0.6667,1.4599,150,150,0,0

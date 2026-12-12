@@ -1,0 +1,2 @@
+Model Name,Accuracy (%),Precision,Recall,F1-Score,Avg Latency/Image (s),Total Images,Successful,Uncertain,Failed
+PaliGemma-3B-mix-224,66.67,0.6667,1.0,0.8,0.3386,150,3,147,0

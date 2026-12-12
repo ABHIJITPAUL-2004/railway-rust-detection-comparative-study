@@ -1,0 +1,2 @@
+Model Name,Accuracy (%),Precision,Recall,F1-Score,Avg Latency/Image (s),Total Images,Training Time (s)
+MobileNetV2,90.78,0.9394,0.8732,0.9051,0.2141,141,451.39
